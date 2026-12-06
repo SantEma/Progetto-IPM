@@ -10,3 +10,5 @@ Foglio di calcolo Google sul Form: https://docs.google.com/spreadsheets/d/15e9sL
 
 
 Foglio documento con le domande per l'intervista: https://docs.google.com/document/d/1nhytFhiQE6GWLZC-BXzcRymH7JjSEqkgcdOKWGzq8Lk/edit?usp=sharing
+
+Foglio della documentazione: https://docs.google.com/document/d/180Nu5K5ETeN6A76J3pkm-fFHguQ5PE25cWPXZyzoo0M/edit?usp=sharing
