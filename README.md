@@ -1,3 +1,9 @@
+>\[!Notes] Momentaneo
+I vari file docx nella cartella generale saranno eliminati o spostati a fine progetto (stessa cosa per la creazione del file della documentazione e dei segnaposto messi dalla prof nella relativa documentazione)
+===
+
+
+
 # Progetto-IPM
 
 Progetto per il corso Interazione Persona-Macchina (Università degli Studi di Bari Aldo Moro, corso L31) A.A. 2026/2027
@@ -11,29 +17,30 @@ Per l'analisi intervisteremo coinquilini con esperienze diverse (case da due per
 
 ## Documentazione e risorse online
 
-- [Foglio di calcolo Google sul Form](https://docs.google.com/spreadsheets/d/15e9sL2tk-xjJM7atiTuzkPOwSyySkXz6iZINbSLrFmQ/edit?usp=sharing)
-- [Foglio documento con le domande per l'intervista](https://docs.google.com/document/d/1nhytFhiQE6GWLZC-BXzcRymH7JjSEqkgcdOKWGzq8Lk/edit?usp=sharing)
-- [Foglio della documentazione](https://docs.google.com/document/d/180Nu5K5ETeN6A76J3pkm-fFHguQ5PE25cWPXZyzoo0M/edit?usp=sharing)
+* [Foglio di calcolo Google sul Form](https://docs.google.com/spreadsheets/d/15e9sL2tk-xjJM7atiTuzkPOwSyySkXz6iZINbSLrFmQ/edit?usp=sharing)
+* [Foglio documento con le domande per l'intervista](https://docs.google.com/document/d/1nhytFhiQE6GWLZC-BXzcRymH7JjSEqkgcdOKWGzq8Lk/edit?usp=sharing)
+* [Foglio della documentazione](https://docs.google.com/document/d/180Nu5K5ETeN6A76J3pkm-fFHguQ5PE25cWPXZyzoo0M/edit?usp=sharing)
 
 ## Materiali nel repository
 
 ### Prototipo Figma
 
-- [Link al prototipo Figma](Materiale%20documentazione/Prototipo%20Figma/Link%20prototipo.md)
-- [Prototipo Hi-Fi (PNG)](Materiale%20documentazione/Prototipo%20Figma/Prototipo%20Hi-Fi.png)
+* [Link al prototipo Figma](Materiale%20documentazione/Prototipo%20Figma/Link%20prototipo.md)
+* [Prototipo Hi-Fi (PNG)](Materiale%20documentazione/Prototipo%20Figma/Prototipo%20Hi-Fi.png)
 
 ### Prototipo Disegno e Valutazione
 
-- [Prototipo Lo-Fi (PDF)](Materiale%20documentazione/Prototipo%20Disegno/Prototipo%20Lo-Fi.pdf)
-- [Valutazione Euristica (XLSX)](Materiale%20documentazione/Prototipo%20Disegno/Valutazione%20Euristica.xlsx)
+* [Prototipo Lo-Fi (PDF)](Materiale%20documentazione/Prototipo%20Disegno/Prototipo%20Lo-Fi.pdf)
+* [Valutazione Euristica (XLSX)](Materiale%20documentazione/Prototipo%20Disegno/Valutazione%20Euristica.xlsx)
 
 ### Raccolta Requisiti
 
-- [Informativa e consenso trattamento dati (PDF)](Raccolta%20Requisiti/DOMUS_Informativa_e_consenso_trattamento.pdf)
-- [Informativa e consenso trattamento dati (DOCX)](Raccolta%20Requisiti/DOMUS_Informativa_e_consenso_trattamento.docx)
-- [Form Raccolta Dati (XLSX)](Raccolta%20Requisiti/Form%20Raccolta%20Dati.xlsx)
-- [Questionario (DOCX)](Raccolta%20Requisiti/Questionario.docx)
+* [Informativa e consenso trattamento dati (PDF)](Raccolta%20Requisiti/DOMUS_Informativa_e_consenso_trattamento.pdf)
+* [Informativa e consenso trattamento dati (DOCX)](Raccolta%20Requisiti/DOMUS_Informativa_e_consenso_trattamento.docx)
+* [Form Raccolta Dati (XLSX)](Raccolta%20Requisiti/Form%20Raccolta%20Dati.xlsx)
+* [Questionario (DOCX)](Raccolta%20Requisiti/Questionario.docx)
 
 ### Contratti firmati per le interviste
 
-- [Cartella contratti firmati per le interviste](Contratti%20firmati%20per%20le%20interviste/)
+* [Cartella contratti firmati per le interviste](Contratti%20firmati%20per%20le%20interviste/)
+
